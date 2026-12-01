@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bohdan Samoilenko — portfólio</title>
+  <meta name="description" content="Osobné portfólio Bohdana Samoilenka, študenta Žilinskej univerzity v Žiline: projekty, o mne a kontakt.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#uvod" class="logo"><img src="img/favicon.svg" alt="" width="34" height="34"><span>Bohdan Samoilenko</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu"><span class="bar" aria-hidden="true"></span><span class="visually-hidden">Otvoriť menu</span></button>
+      <nav id="menu" class="main-nav" aria-label="Hlavné menu">
+        <ul>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#o-mne">O mne</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah">
+    <section id="uvod" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Portfólio</p>
+          <h1>Ahoj, som Bohdan Samoilenko</h1>
+          <p class="lead">Študent Žilinskej univerzity v Žiline. Zaujímam sa o e-commerce, logistiku a o to, ako navrhnúť web, ktorý ľudia naozaj používajú.</p>
+          <div class="actions">
+            <a href="#projekty" class="btn btn-primary">Pozrieť projekty</a>
+            <a href="#kontakt" class="btn btn-ghost">Kontakt</a>
+          </div>
+        </div>
+        <svg class="hero-art reveal" viewBox="0 0 400 300" role="img" aria-label="Dekoratívna ilustrácia: okno prehliadača s grafom a prepojenými bodmi">
+          <rect x="40" y="40" width="300" height="200" rx="16" fill="#FFFFFF" opacity=".08"/>
+          <rect x="40" y="40" width="300" height="32" rx="16" fill="#FFFFFF" opacity=".12"/>
+          <circle cx="62" cy="56" r="5" fill="#5EEAD4"/><circle cx="80" cy="56" r="5" fill="#CCEFEA"/><circle cx="98" cy="56" r="5" fill="#FFFFFF" opacity=".5"/>
+          <rect x="66" y="96" width="120" height="12" rx="6" fill="#CCEFEA" opacity=".8"/>
+          <rect x="66" y="118" width="90" height="10" rx="5" fill="#FFFFFF" opacity=".35"/>
+          <rect x="66" y="170" width="26" height="46" rx="4" fill="#5EEAD4"/>
+          <rect x="102" y="150" width="26" height="66" rx="4" fill="#2DD4BF"/>
+          <rect x="138" y="182" width="26" height="34" rx="4" fill="#CCEFEA"/>
+          <path d="M214 196l36-40 30 22 40-62" stroke="#5EEAD4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="214" cy="196" r="7" fill="#FFFFFF"/><circle cx="250" cy="156" r="7" fill="#FFFFFF"/><circle cx="280" cy="178" r="7" fill="#FFFFFF"/><circle cx="320" cy="116" r="7" fill="#5EEAD4"/>
+          <circle cx="352" cy="252" r="30" fill="#0F766E" opacity=".55"/><circle cx="30" cy="250" r="16" fill="#5EEAD4" opacity=".35"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="projekty" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2"/></svg>Projekty</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-art art-1" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3 id="p1-nazov">Web kaviarne Kohfeholik</h3>
+              <p id="p1-popis">Navrhol som web kaviarne od persón cez papierový prototyp až po živú stránku s ponukou a online rezerváciou stola.</p>
+              <p class="card-tag">Návrh a tvorba webových stránok</p>
+              <a class="card-link" href="https://bsamojlenko14-cmd.github.io/kohfeholik-web/" target="_blank" rel="noopener">Pozrieť web</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-art art-2" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3 id="p2-nazov">AGV verzus AMR</h3>
+              <p id="p2-popis">Prezentácia, v ktorej porovnávam dve koncepcie automatizácie vnútorného toku materiálu v skladoch a distribučných centrách.</p>
+              <p class="card-tag">Mechanizácia a automatizácia distribučných činností</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-art art-3" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3 id="p3-nazov">Parkovanie študentov na UNIZA</h3>
+              <p id="p3-popis">Dotazníkový prieskum o tom, či sú ceny parkovania primerané, ako dlho študenti hľadajú miesto a čo by zlepšili.</p>
+              <p class="card-tag">Výskum trhu</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-mne" class="section section-alt">
+      <div class="container about">
+        <img class="avatar reveal" src="img/avatar.svg" alt="Avatar — ilustrácia Bohdana Samoilenka" width="220" height="220">
+        <div class="reveal">
+          <h2 class="section-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>O mne</h2>
+          <p>Študujem 3. ročník bakalárskeho programu Distribučné technológie a služby na Fakulte PEDAS Žilinskej univerzity v Žiline. Na štúdiu ma baví spájať technológie s praxou — ako e-shopy a distribučné služby fungujú zvnútra a ako ich ľudia používajú.</p>
+          <p>Na predmete Návrh a tvorba webových stránok som si prešiel celý proces tvorby webu: od cieľa a persón cez prototyp až po web postavený s pomocou AI a nasadený na internet.</p>
+          <ul class="skills">
+            <li>Návrh webu (UX)</li><li>Prototypovanie</li><li>HTML a CSS</li><li>Práca s AI</li><li>GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h2 class="section-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Kontakt</h2>
+        <p>Chceš sa spojiť? Napíš mi alebo sa pozri na moje projekty na GitHube.</p>
+      </div>
+      <ul class="contact">
+        <li><a href="https://github.com/bsamojlenko14-cmd" target="_blank" rel="noopener">GitHub: bsamojlenko14-cmd</a></li>
+      </ul>
+    </div>
+    <p class="container copy">© 2026 Bohdan Samoilenko · Portfólio vytvorené na predmete Návrh a tvorba webových stránok (UNIZA)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
